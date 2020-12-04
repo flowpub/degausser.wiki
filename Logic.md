@@ -1,0 +1,1 @@
+Degausser takes a root node, and recursively processes its children.
